@@ -14,6 +14,7 @@ import {
 import Navbar from './Navbar'
 import Footer from './Footer'
 import VehicleBookingForm from './VehicleBookingForm'
+import { uploadedGallery } from '../lib/imagekit-gallery'
 import VehicleImageGallery from './VehicleImageGallery'
 import type { Vehicle } from './VehicleList'
 import { serviceSchema } from '../lib/seo'
@@ -189,7 +190,7 @@ export default function VehicleDetail({
           <div className="flex flex-col">
 
             {/* 1. Interactive gallery */}
-            <VehicleImageGallery images={galleryImages} videos={vehicle.videos} vehicleName={vehicle.name} />
+            <VehicleImageGallery images={uploadedGallery(vehicle.slug) ?? galleryImages} fallbackPhoto={vehicle.image} videos={vehicle.videos} vehicleName={vehicle.name} />
 
             {/* 2. Title, with the rating closing the row.
                    The rating used to sit under the title in a row of chips,

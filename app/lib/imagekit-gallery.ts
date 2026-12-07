@@ -1,0 +1,20 @@
+export const IMAGEKIT_ENDPOINT = 'https://ik.imagekit.io/jqzwviwr9v/'
+
+const uploadedPhotos: Record<string, readonly number[]> = {
+  '53-seater-coach': [1, 2, 3, 4, 5],
+  '55-seater-neoplan-tourliner': [1, 2, 3, 4, 5],
+  '49-seater-mercedes-turismo': [1, 2, 3, 4, 5],
+  '35-seater-turas-midi': [1, 2, 3, 4, 5],
+  '19-seater-minibus': [1, 2, 3, 4, 5],
+  '16-seater-vip-sprinter': [1, 2, 3, 4, 5],
+  '7-seater-mpv-v-class': [1, 2, 3, 4, 5],
+  'mercedes-v-class': [2, 3, 4, 5],
+}
+
+export function uploadedGallery(slug: string) {
+  return uploadedPhotos[slug]?.map(id => IMAGEKIT_ENDPOINT + slug + '/' + id)
+}
+
+export function imagekitLoader({ src, width }: { src: string; width: number }) {
+  return src + '?tr=w-' + width + ',q-75,f-webp'
+}
