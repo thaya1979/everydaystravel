@@ -6,8 +6,11 @@ import HomeFleet from './components/HomeFleet'
 import Testimonials from './components/Testimonials'
 import Footer from './components/Footer'
 
-const heroClips = ['Hero_video1.mp4', 'Hero_video2.mp4', 'Herosection_video3.mp4']
-  .map(file => IMAGEKIT_ENDPOINT + 'Videos/' + file + '?tr=w-960,q-65,f-mp4')
+const heroClips = [
+  IMAGEKIT_ENDPOINT + 'Videos/hero_video_1/ik-video.mp4?updatedAt=1796648679652',
+  IMAGEKIT_ENDPOINT + 'Videos/Hero_video2.mp4?tr=w-960,q-65,f-mp4',
+  IMAGEKIT_ENDPOINT + 'Videos/Herosection_video3.mp4?tr=w-960,q-65,f-mp4',
+]
 
 const heroPoster = IMAGEKIT_ENDPOINT + 'Group%20vehicle%20images/IMG_3039.jpg'
 const footerPoster = IMAGEKIT_ENDPOINT + 'Videos/Hero_video1.mp4/ik-thumbnail.jpg'
