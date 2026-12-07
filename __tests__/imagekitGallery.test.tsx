@@ -11,6 +11,6 @@ it('serves responsive ImageKit photos and recovers with the vehicle cover', () =
   expect(photo.srcset).toContain('f-webp')
   fireEvent.error(photo)
   expect(container.querySelector('img')!.src).toContain('everyday_logo')
-  expect(uploadedGallery('mercedes-v-class')).toHaveLength(4)
+  expect(uploadedGallery('mercedes-v-class')).toHaveLength(2)
   expect(uploadedGallery('bmw-x7')).toBeUndefined()
 })

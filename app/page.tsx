@@ -1,11 +1,16 @@
-import { FOOTER_VIDEO, HERO_VIDEO, SECOND_HERO_VIDEO } from './lib/fleet-media'
+import { IMAGEKIT_ENDPOINT } from './lib/imagekit-gallery'
 import LandingContent from './components/LandingContent'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import HomeServices from './components/HomeServices'
-import FleetCarousel from './components/FleetCarousel'
+import HomeFleet from './components/HomeFleet'
 import Testimonials from './components/Testimonials'
 import Footer from './components/Footer'
+
+const heroClips = ['Hero_video1.mp4', 'Hero_video2.mp4', 'Herosection_video3.mp4']
+  .map(file => IMAGEKIT_ENDPOINT + 'Videos/' + file + '?tr=w-960,q-65,f-mp4')
+
+const heroPoster = IMAGEKIT_ENDPOINT + 'Group%20vehicle%20images/IMG_3039.jpg'
+const footerPoster = IMAGEKIT_ENDPOINT + 'Videos/Hero_video1.mp4/ik-thumbnail.jpg'
 
 export default function Home() {
   return (
@@ -14,7 +19,8 @@ export default function Home() {
       {/* The story copy that used to sit here is coming back once the card
           layout is settled — pass `story` and `storyCta` again to restore it. */}
       <Hero
-        videoSrc={[HERO_VIDEO, SECOND_HERO_VIDEO, FOOTER_VIDEO]}
+        imageSrc={heroPoster}
+        videoSrc={heroClips}
         lines={[
           { text: 'Choose Everydays Travel', accent: false },
           { text: 'for coach hire in London', accent: true },
@@ -22,11 +28,10 @@ export default function Home() {
         subtext="Private coach and minibus hire with professional drivers across London and Surrey. From airport transfers and school trips to corporate events and days out, choose a vehicle for your group and itinerary."
         inlineForm
       />
-      <HomeServices />
-      <FleetCarousel />
+      <HomeFleet />
       <LandingContent page="home" />
       <Testimonials />
-      <Footer />
+      <Footer video={heroClips[2]} poster={footerPoster} />
     </>
   )
 }

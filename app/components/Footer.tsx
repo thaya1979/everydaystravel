@@ -92,12 +92,12 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
-export default function Footer() {
+export default function Footer({ video = FOOTER_VIDEO, poster = COACH_PHOTO }: { video?: string; poster?: string } = {}) {
   return (
     <footer>
       {/* ── Pre-footer CTA ── */}
       <div className="relative overflow-hidden">
-        <BackgroundMedia image={COACH_PHOTO} alt="" sizes="100vw" clips={[FOOTER_VIDEO]} />
+        <BackgroundMedia image={poster} alt="" sizes="100vw" clips={[video]} />
         {/* Gradient overlay — kept light so the coaches read, leaning on the
             copy's own shadow rather than a scrim to hold contrast. */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#04060E]/50 via-[#04060E]/10 to-[#04060E]/40" />
