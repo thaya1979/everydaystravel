@@ -8,7 +8,6 @@ import { ChevronDown, ChevronRight, Menu, X, ArrowRight, Phone, PhoneCall, Mail,
 import { AnimatePresence, motion } from 'motion/react'
 import { FLEET_CATEGORIES } from '../data/fleet'
 import SiteLink from './SiteLink'
-import ChristmasBanner from './ChristmasBanner'
 import { WhatsAppIcon, WHATSAPP_HREF } from './icons/social'
 import { EMAIL, EMAIL_HREF, PHONE, PHONE_HREF } from './contact/contact-details'
 
@@ -148,7 +147,6 @@ export default function Navbar({
           : 'bg-transparent border-transparent',
       ].join(' ')}
     >
-      <ChristmasBanner quoteHref={pathname === '/christmas' ? '#christmas-quote' : undefined} />
 
       {/* ── Top contact bar — solid, and only while the hero is still in view.
              Collapses to nothing once the page scrolls, leaving the nav alone.

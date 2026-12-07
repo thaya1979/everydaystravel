@@ -7,7 +7,7 @@ import { CHAUFFEUR_CARS, LUXURY_MINIBUSES } from '../data/fleet'
 import { COACH_PHOTO } from '../lib/fleet-media'
 
 export const metadata = createPageMetadata({
-  title: 'Coach & Minibus Fleet',
+  title: 'Chauffeur Cars, Minibuses and Coaches for Hire in London',
   description:
     'Browse the Everydays Travel fleet: luxury minibuses, executive coaches and chauffeur-driven cars for hire across London, Surrey and the UK.',
   path: '/fleet',
@@ -44,17 +44,17 @@ export default function FleetPage() {
       <Hero
         badge="Our Fleet"
         lines={[
-          { text: 'Vehicles Built',  accent: false },
-          { text: 'for Comfort &',   accent: false },
-          { text: 'Every Occasion',  accent: true  },
+          { text: 'Chauffeur Cars,',  accent: false },
+          { text: 'Minibuses and',   accent: false },
+          { text: 'Coaches for Hire',  accent: true  },
         ]}
-        subtext="From executive chauffeur cars to luxury minibuses and premium coaches. Every vehicle in our fleet is maintained to the highest standard."
+        subtext="Compare chauffeur cars, a 7-seat MPV, 16 and 19-seat minibuses and coaches for up to 55 passengers. All are available with a driver from London and Surrey."
         imageSrc={COACH_PHOTO}
       />
       <ServicesGrid
         services={FLEET}
         heading="Our Fleet"
-        subtext="Explore our range of premium vehicles designed to offer exceptional comfort and safety for all your travel needs."
+        subtext="Choose a category to see vehicle photos, seating capacity and luggage space."
       />
       <Footer />
     </>

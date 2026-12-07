@@ -7,7 +7,7 @@ import Footer from '../components/Footer'
 import { createPageMetadata } from '../lib/seo'
 
 export const metadata = createPageMetadata({
-  title: 'Coach & Minibus Hire Services',
+  title: 'Coach and Minibus Hire Services in London and Surrey',
   description:
     'Coach and minibus hire across London, Surrey and the UK: airport transfers, corporate travel, weddings, school trips, group travel and private hire.',
   path: '/services',
@@ -20,11 +20,11 @@ export default function ServicesPage() {
       <Hero
         badge="Our Services"
         lines={[
-          { text: 'Transport',     accent: false },
-          { text: 'Solutions for', accent: false },
-          { text: 'Every Journey', accent: true  },
+          { text: 'Coach and Minibus',     accent: false },
+          { text: 'Hire Services in', accent: false },
+          { text: 'London and Surrey', accent: true  },
         ]}
-        subtext="From airport transfers to weddings and school trips, we have the right vehicle and the right team for every occasion."
+        subtext="Book a coach or minibus with a driver for airport transfers, school trips, conferences, weddings or private group travel. Choose your journey below."
         imageSrc={TOURISMO_PHOTO}
       />
       <ServicesGrid />

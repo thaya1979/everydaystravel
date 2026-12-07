@@ -1,4 +1,5 @@
-import { COACH_PHOTO, FOOTER_VIDEO } from '@/app/lib/fleet-media'
+import { HERO_POSTER } from '@/app/lib/imagekit-gallery'
+import { FOOTER_VIDEO } from '@/app/lib/fleet-media'
 import Image from '@/app/components/SiteImage'
 import { Phone, Mail, Clock, MapPin, ArrowRight, ArrowUpRight } from 'lucide-react'
 import { WhatsAppIcon, InstagramIcon, FacebookIcon, LinkedInIcon, WHATSAPP_HREF, INSTAGRAM_HREF, FACEBOOK_HREF, LINKEDIN_HREF, SOCIAL_BRAND } from './icons/social'
@@ -92,7 +93,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
-export default function Footer({ video = FOOTER_VIDEO, poster = COACH_PHOTO }: { video?: string; poster?: string } = {}) {
+export default function Footer({ video = FOOTER_VIDEO, poster = HERO_POSTER }: { video?: string; poster?: string } = {}) {
   return (
     <footer>
       {/* ── Pre-footer CTA ── */}

@@ -1,5 +1,6 @@
 import { COACH_PHOTO } from '@/app/lib/fleet-media'
 
+import ResponsiveHeroMedia from './ResponsiveHeroMedia'
 import BackgroundMedia from './BackgroundMedia'
 import { Phone } from 'lucide-react'
 import HeroQuoteForm from './HeroQuoteForm'
@@ -22,6 +23,7 @@ export interface HeroProps {
   subtext?:  string
   /** One clip, or several played back to back in order then looped. */
   videoSrc?: string | string[]
+  carouselPhotos?: string[]
   imageSrc?: string
   /**
    * Moves the quote form into the hero as a narrow card in place of the copy,
@@ -48,6 +50,7 @@ export default function Hero({
   storyCta,
   showContact = false,
   subtext  = 'Reliable, professional transport for airport transfers, events and group travel.',
+  carouselPhotos,
   videoSrc,
   imageSrc = DEFAULT_HERO_IMAGE,
   inlineForm = false,
@@ -59,13 +62,13 @@ export default function Hero({
       aria-label="hero"
       className="relative flex flex-col min-h-screen bg-[#0C0F1C]"
     >
-      <BackgroundMedia
+      {carouselPhotos?.length ? <ResponsiveHeroMedia photos={carouselPhotos} poster={imageSrc} video={clips?.[0]} /> : <BackgroundMedia
         image={imageSrc}
         alt="Everydays Travel fleet of luxury coaches"
         sizes="100vw"
         clips={clips}
         aboveFold
-      />
+      />}
 
       {/* Gradient layers */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#0C0F1C]/40 via-transparent to-transparent" />

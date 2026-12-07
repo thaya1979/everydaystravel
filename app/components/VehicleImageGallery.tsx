@@ -80,7 +80,7 @@ export default function VehicleImageGallery({ images, videos, vehicleName, fallb
           miniature rather than a differently-cropped set of the same shots. */}
       <div
         ref={pane}
-        className="relative w-full rounded-2xl overflow-hidden"
+        className="relative overflow-hidden max-md:mx-[calc(50%_-_50vw)] md:w-full md:rounded-2xl"
         style={{ aspectRatio: '3/2', backgroundColor: GALLERY_BACKGROUND }}
       >
         <div key={selected} className="absolute inset-0 bg-cover bg-center"

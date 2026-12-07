@@ -1,5 +1,7 @@
 export const IMAGEKIT_ENDPOINT = 'https://ik.imagekit.io/jqzwviwr9v/'
 
+export const HERO_POSTER = IMAGEKIT_ENDPOINT + 'Group%20vehicle%20images/IMG_3039.jpg'
+
 const uploadedPhotos: Record<string, readonly number[]> = {
   '53-seater-coach': [1, 2, 3, 4, 5],
   '55-seater-neoplan-tourliner': [1, 2, 3, 4, 5],

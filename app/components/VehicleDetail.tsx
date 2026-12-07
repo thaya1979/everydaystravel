@@ -243,11 +243,11 @@ export default function VehicleDetail({
               <div className="mb-8 grid gap-4 border-y border-[#EBBA6F]/30 py-5 sm:grid-cols-2">
                 <h2 className="flex items-center gap-3 text-xl font-semibold text-[#EBBA6F]">
                   <ShieldCheck aria-hidden className="size-6 shrink-0" />
-                  Luxury travel, guaranteed
+                  Safe journeys in luxurious comfort
                 </h2>
                 <h2 className="flex items-center gap-3 text-xl font-semibold text-[#EBBA6F]">
                   <UserCheck aria-hidden className="size-6 shrink-0" />
-                  17+ years in the industry
+                  Welcoming guests with care since 2009
                 </h2>
               </div>
             )}
