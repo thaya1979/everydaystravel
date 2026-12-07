@@ -9,7 +9,6 @@ import Testimonials from './components/Testimonials'
 import Footer from './components/Footer'
 
 const heroVideo = IMAGEKIT_ENDPOINT + 'Videos/hero_video_1/ik-video.mp4?updatedAt=1796648679652'
-const footerVideo = IMAGEKIT_ENDPOINT + 'Videos/Herosection_video3.MOV?tr=w-960,q-65,f-mp4'
 
 export default function Home() {
   return (
@@ -31,7 +30,7 @@ export default function Home() {
       <HomeFleet />
       <LandingContent page="home" />
       <Testimonials />
-      <Footer video={footerVideo} />
+      <Footer />
     </>
   )
 }

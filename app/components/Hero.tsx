@@ -29,6 +29,7 @@ export interface HeroProps {
    * Moves the quote form into the hero as a narrow card in place of the copy,
    * rather than sitting full-width underneath it.
    */
+  showTrustBar?: boolean
   inlineForm?: boolean | 'form-only'
 }
 
@@ -54,6 +55,7 @@ export default function Hero({
   videoSrc,
   imageSrc = DEFAULT_HERO_IMAGE,
   inlineForm = false,
+  showTrustBar = true,
 }: HeroProps = {}) {
   const clips = typeof videoSrc === 'string' ? [videoSrc] : videoSrc
 
@@ -210,9 +212,9 @@ export default function Hero({
 
       {/* Trust bar — pinned to the foot of the hero so it reads against the
           bottom fade rather than floating in the middle of the footage. */}
-      <div className="relative z-10 mt-auto">
+      {showTrustBar && <div className="relative z-10 mt-auto">
         <TrustBar />
-      </div>
+      </div>}
     </section>
   )
 }

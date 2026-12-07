@@ -1,5 +1,4 @@
 import { HERO_POSTER } from '@/app/lib/imagekit-gallery'
-import { FOOTER_VIDEO } from '@/app/lib/fleet-media'
 import Image from '@/app/components/SiteImage'
 import { Phone, Mail, Clock, MapPin, ArrowRight, ArrowUpRight } from 'lucide-react'
 import { WhatsAppIcon, InstagramIcon, FacebookIcon, LinkedInIcon, WHATSAPP_HREF, INSTAGRAM_HREF, FACEBOOK_HREF, LINKEDIN_HREF, SOCIAL_BRAND } from './icons/social'
@@ -93,12 +92,12 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
-export default function Footer({ video = FOOTER_VIDEO, poster = HERO_POSTER }: { video?: string; poster?: string } = {}) {
+export default function Footer() {
   return (
     <footer>
       {/* ── Pre-footer CTA ── */}
       <div className="relative overflow-hidden">
-        <BackgroundMedia image={poster} alt="" sizes="100vw" clips={[video]} />
+        <BackgroundMedia image={HERO_POSTER} alt="" sizes="100vw" />
         {/* Gradient overlay — kept light so the coaches read, leaning on the
             copy's own shadow rather than a scrim to hold contrast. */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#04060E]/50 via-[#04060E]/10 to-[#04060E]/40" />
