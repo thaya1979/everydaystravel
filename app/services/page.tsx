@@ -1,4 +1,5 @@
-import { TOURISMO_PHOTO } from '@/app/lib/fleet-media'
+import { fleetMediaUrl } from '@/app/lib/fleet-media'
+import { IMAGEKIT_ENDPOINT } from '@/app/lib/imagekit-gallery'
 import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
 import ServicesGrid from '../components/ServicesGrid'
@@ -24,8 +25,9 @@ export default function ServicesPage() {
           { text: 'Hire Services in', accent: false },
           { text: 'London and Surrey', accent: true  },
         ]}
-        subtext="Book a coach or minibus with a driver for airport transfers, school trips, conferences, weddings or private group travel. Choose your journey below."
-        imageSrc={TOURISMO_PHOTO}
+        inlineForm="form-only"
+        videoSrc={IMAGEKIT_ENDPOINT + 'Videos/Hero_video2.mp4?tr=w-960,q-65,f-mp4'}
+        imageSrc={fleetMediaUrl('53-seater-coach/IMG_3116.JPG')}
       />
       <ServicesGrid />
       <Testimonials />

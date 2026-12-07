@@ -29,7 +29,7 @@ export interface HeroProps {
    * Moves the quote form into the hero as a narrow card in place of the copy,
    * rather than sitting full-width underneath it.
    */
-  inlineForm?: boolean
+  inlineForm?: boolean | 'form-only'
 }
 
 const DEFAULT_HERO_IMAGE =
@@ -95,7 +95,7 @@ export default function Hero({
                own shadow so it stays legible on the brighter video frames. */
             <>
               <h1
-                className="mb-8 leading-[1.22] tracking-[-0.025em]"
+                className={inlineForm === 'form-only' ? 'sr-only' : 'mb-8 leading-[1.22] tracking-[-0.025em]'}
                 style={{ fontFamily: 'var(--font-ui)', fontWeight: 600 }}
               >
                 {lines.map((line) => (
