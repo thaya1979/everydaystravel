@@ -64,10 +64,10 @@ export default function ChristmasPaper() {
 
   return (
     <>
-    <div className="relative">
+    <div className="relative grid">
     <button type="button" aria-label={open ? "Rewrap your festive gift" : undefined} aria-pressed={open}
       onClick={() => setOpen(value => !value)}
-      className="relative isolate block h-[70vh] w-full cursor-pointer overflow-hidden bg-[#18513e] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white">
+      className="relative isolate block [grid-area:1/1] min-h-[clamp(19rem,95vw,32rem)] md:min-h-0 md:h-[70vh] w-full cursor-pointer overflow-hidden bg-[#18513e] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white">
       <svg aria-hidden="true" className="absolute top-0 left-1/2 h-full w-auto -translate-x-1/2 overflow-visible" viewBox={`-150 0 300 ${sectionHeight}`} preserveAspectRatio="xMidYMid meet">
         <defs>
           <radialGradient id="star-light-spill">
@@ -113,7 +113,7 @@ export default function ChristmasPaper() {
             <defs>
               <path id="christmas-greeting-arc" d="M 30 160 Q 500 -10 970 160"/>
             </defs>
-            <text fill="#fff5d9" fontSize="90" fontStyle="italic" fontFamily="'Snell Roundhand', 'Brush Script MT', 'URW Chancery L', cursive" textAnchor="middle">
+            <text className="-translate-y-[140px] sm:translate-y-0" fill="#fff5d9" fontSize="90" fontStyle="italic" fontFamily="'Snell Roundhand', 'Brush Script MT', 'URW Chancery L', cursive" textAnchor="middle">
               <textPath href="#christmas-greeting-arc" startOffset="50%" textLength="870" lengthAdjust="spacingAndGlyphs">Christmas month is here</textPath>
             </text>
             <g transform="translate(500 159)">
@@ -134,10 +134,10 @@ export default function ChristmasPaper() {
       )}
       {((open && progress <= 0.92) || (!open && progress >= 0.5)) && <span className="sr-only">Everydays Travel festive gift</span>}
     </button>
-    {open && progress > 0.92 && (
-      <div className="pointer-events-none absolute inset-x-0 top-[12%] bottom-[3%] flex items-center justify-center px-4 text-[#fff5d9]">
-        <div className="pointer-events-auto grid max-h-full w-full max-w-7xl gap-4 overflow-y-auto p-1 sm:grid-cols-[0.9fr_1.1fr] sm:items-center sm:gap-x-10 sm:gap-y-8">
-          <div className="relative my-6 aspect-[1050/433] w-[83%] max-w-[33rem] place-self-center">
+    {open && (
+      <div className={`pointer-events-none relative [grid-area:1/1] flex items-center justify-center px-4 pt-24 pb-8 md:absolute md:inset-x-0 md:top-[12%] md:bottom-[3%] md:py-0 text-[#fff5d9] ${progress > 0.92 ? 'visible' : 'invisible'}`}>
+        <div className="pointer-events-auto grid min-w-0 md:max-h-full w-full max-w-7xl gap-y-4 md:overflow-y-auto p-1 md:grid-cols-[0.9fr_1.1fr] md:items-center md:gap-x-10 md:gap-y-8">
+          <div className="relative my-6 aspect-[1050/433] w-[88%] md:w-[83%] max-w-[33rem] place-self-center">
             <img src="/images/christmas-coupon.webp" alt="" aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full brightness-90" style={{ transform: 'translate(6%, -9%) rotate(8deg)' }}/>
             <article aria-label="Christmas travel coupon" className="absolute inset-0 bg-contain bg-center bg-no-repeat text-[#780e20] [container-type:inline-size]" style={{ backgroundImage: "url('/images/christmas-coupon.webp')", transform: 'rotate(-4deg)' }}>
             <div className="absolute inset-y-[10%] left-[5%] flex w-[18%] items-center justify-center">
@@ -151,7 +151,7 @@ export default function ChristmasPaper() {
             </div>
             </article>
           </div>
-          <div className="relative mx-auto h-[25vh] w-full sm:h-[min(43vh,32rem)]">
+          <div className="relative mx-auto mt-4 aspect-[590/484] w-[min(85%,22rem)] md:mt-0 md:aspect-auto md:w-full md:h-[min(43vh,32rem)]">
             <svg role="img" aria-label="Six Everydays Travel fleet photos arranged as a Christmas tree beneath a gold star" viewBox="65 39 590 484" className="absolute inset-0 h-full w-full">
               <path d="M360 40v29m-17-15h34m-28-9 22 19m-22-1 22-18" fill="none" stroke="#ffe1a0" strokeWidth="2"/>
               {[
@@ -170,10 +170,10 @@ export default function ChristmasPaper() {
             </svg>
           </div>
           {[
-            { label: 'Get Quote', href: '/christmas#christmas-quote', position: 'row-start-2 sm:col-start-1' },
-            { label: 'Play and win £1000', href: "mailto:sales@everydaystravel.co.uk?subject=Christmas%20contest%20entry&body=Please%20enter%20me%20in%20the%20Everydays%20Travel%20Christmas%20contest.", position: 'sm:col-start-2 sm:row-start-2' },
+            { label: 'Get Quote', href: '/christmas#christmas-quote', position: 'row-start-2 md:col-start-1' },
+            { label: 'Play and win £1000', href: "mailto:sales@everydaystravel.co.uk?subject=Christmas%20contest%20entry&body=Please%20enter%20me%20in%20the%20Everydays%20Travel%20Christmas%20contest.", position: 'md:col-start-2 md:row-start-2' },
           ].map(({ label, href, position }) => (
-            <a key={label} href={href} className={`${position} text-center min-w-[min(16rem,100%)] relative mt-2 justify-self-center sm:mt-0 overflow-hidden rounded-full bg-[#EBBA6F] px-9 py-4 text-base font-semibold text-[#0C0F1C] sm:px-12 sm:text-lg shadow-[0_0_18px_rgba(235,186,111,0.35)] transition-colors hover:bg-[#DDA85E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white`}>
+            <a key={label} href={href} className={`${position} text-center min-w-[min(16rem,100%)] relative mt-2 justify-self-center md:mt-0 overflow-hidden rounded-full bg-[#EBBA6F] px-9 py-4 text-base font-semibold text-[#0C0F1C] md:px-12 md:text-lg shadow-[0_0_18px_rgba(235,186,111,0.35)] transition-colors hover:bg-[#DDA85E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white`}>
             <motion.span aria-hidden className="pointer-events-none absolute inset-0 -skew-x-[20deg] bg-gradient-to-r from-transparent via-white/30 to-transparent motion-reduce:hidden"
               animate={{ x: ['-120%', '220%'] }} transition={{ duration: 1.6, repeat: Infinity, repeatDelay: 2.8, ease: 'easeInOut' }}/>
             <span className="relative">{label}</span>
