@@ -31,12 +31,17 @@ export const LANDING_CONTENT: Record<string, LandingPageContent> = {
   },
   home: {
     heading: 'London coach hire, planned around your group',
-    intro: 'Our depot is in Feltham, serving London, Surrey and the surrounding areas. Hire a coach or minibus with a driver for a single transfer, a return trip or a longer itinerary across the UK and Europe.',
+    intro: 'Everydays Travel provides private coach and minibus hire with a driver across London and Surrey from our depot in Feltham, West London. Book a single transfer, a return journey or a longer trip across the UK and Europe.',
     sections: [
       {
         heading: 'What size minibus or coach do I need?',
         text: 'For up to seven passengers, consider the Mercedes-Benz V-Class MPV. For eight to 19 passengers, compare the 16 and 19-seat minibuses. Larger groups can choose a 35, 49, 53 or 55-seat coach. Include suitcases or sports equipment in your enquiry so we can confirm luggage space.',
-        links: [{ label: 'Compare minibuses with drivers', href: '/fleet/luxury-minibuses' }, { label: 'Compare executive coaches', href: '/fleet/executive-coaches' }, { label: 'West London coach hire', href: '/areas/west-london' }],
+        links: [{ label: 'Compare minibuses with drivers', href: '/fleet/luxury-minibuses' }, { label: 'Compare executive coaches', href: '/fleet/executive-coaches' }],
+      },
+      {
+        heading: 'Can you collect our group at Heathrow or a London hotel?',
+        text: 'Yes. We arrange private transfers between Heathrow and London hotels, as well as group collections in Feltham, Hounslow, Ealing and Chiswick. For an airport arrival, send the flight number, terminal, passenger count and number of bags. For a hotel pickup, share the hotel name, street address and required arrival time at your destination so we can agree a suitable meeting point.',
+        links: [{ label: 'Heathrow group transfers', href: '/services/airport-transfers/heathrow' }, { label: 'London hotel and sightseeing guides', href: '/guides/london' }, { label: 'West London pickup areas', href: '/areas/west-london' }],
       },
       {
         heading: 'School trips, corporate events and private journeys',
